@@ -1,0 +1,9 @@
+Phan 1 - Phan tich logic
+- JWT bi bao Invalid vi khi giai ma/kiem tra chu ky, code dang dung mot secret key moi (differentKey) khac voi key da dung de ky.
+- Chu ky JWT duoc tao tu key ky ban dau, nen khi xac thuc bang key khac thi chu ky khong khop, parser se nem loi va token bi xem la khong hop le.
+- Quy trinh dung: cung mot key (hoac cung cap public key tuong ung) phai duoc dung nhat quan cho ca buoc ky va buoc xac thuc.
+
+Phan 2 - Cach sua
+- Su dung cung mot key cho viec signWith va setSigningKey.
+- Parse mot lan sau do lay subject, userId, roles tu payload (claims).
+
